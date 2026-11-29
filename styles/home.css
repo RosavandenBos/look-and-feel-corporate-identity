@@ -12,19 +12,29 @@
 body {
     margin: 0;
     font-family: var(--font-body);
-}
 
-/* Alle gewone tekst Arial */
-p, a, button, summary, li {
-    font-family: var(--font-body);
-}
+    /* Alle gewone tekst Arial */
+    & p,
+    & a,
+    & button,
+    & summary,
+    & li {
+        font-family: var(--font-body);
+    }
 
-/* Koppen Gelasio */
-h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-family);
+    /* Koppen Gelasio */
+    & h1,
+    & h2,
+    & h3,
+    & h4,
+    & h5,
+    & h6 {
+        font-family: var(--font-family);
+    }
 }
 
 /* Gelijke paginabreedte */
+
 .nav,
 .hero,
 .features,
@@ -34,6 +44,10 @@ h1, h2, h3, h4, h5, h6 {
     max-width: 1520px;
     margin-left: auto;
     margin-right: auto;
+
+    @media (max-width: 768px) {
+        width: calc(100% - 3rem);
+    }
 }
 
 
