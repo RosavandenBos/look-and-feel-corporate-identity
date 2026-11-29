@@ -183,7 +183,6 @@ body {
     }
 }
 
-
 /* ========================================
    KENMERKEN
    ======================================== */
@@ -192,24 +191,32 @@ body {
     padding: 2rem 0;
     display: flex;
     gap: 2rem;
-}
 
-.features article {
-    width: 155px;
-    height: 155px;
-    flex: 0 0 155px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background: var(--accent-color-lighter);
-    border-radius: 50%;
-    text-align: center;
-}
+    & article {
+        width: 155px;
+        height: 155px;
+        flex: 0 0 155px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: var(--accent-color-lighter);
+        border-radius: 50%;
+        text-align: center;
+    }
 
-.features h2 {
-    font-size: 2rem;
-    margin: 0;
+    & h2 {
+        font-size: 2rem;
+        margin: 0;
+    }
+
+    @media (max-width: 768px) {
+        padding: 2rem 0;
+        display: grid;
+        grid-template-columns: repeat(2, 140px);
+        justify-content: center;
+        gap: 1.5rem;
+    }
 }
 
 
