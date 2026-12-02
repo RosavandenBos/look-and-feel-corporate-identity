@@ -17,13 +17,13 @@ Het doel van deze opdracht is om een herkenbare en duidelijke stijl te ontwikkel
 
 Omdat er nog geen huisstijl was, kregen we de vrijheid om zelf ontwerpkeuzes te maken. We hebben nagedacht over welke kleuren, lettertypes en vormen goed bij de opdrachtgever passen. Al deze keuzes hebben we vastgelegd in een styleguide.
 
-<img width="1432" height="794" alt="Scherm­afbeelding 2026-12-02 om 14 27 42" src="https://github.com/user-attachments/assets/3d4e7e1a-9625-44a8-bed3-cd9ebec7213d" />
+<img width="530" height="684" alt="Scherm­afbeelding 2026-12-02 om 14 27 26" src="https://github.com/user-attachments/assets/e3b7efa0-7180-47c6-b8c2-2bdcbf23dc3f" />
 
 Vanuit deze styleguide hebben we een gezamenlijke stylesheet gemaakt. Hierin staan de basisregels voor de vormgeving van de website. Zo zorgen we ervoor dat alle pagina's dezelfde stijl hebben en dat de website één geheel vormt.
 
 Tijdens het project kijk ik steeds of de gemaakte keuzes goed werken en pas ik waar nodig onderdelen aan.
 
-<img width="530" height="684" alt="Scherm­afbeelding 2026-12-02 om 14 27 26" src="https://github.com/user-attachments/assets/e3b7efa0-7180-47c6-b8c2-2bdcbf23dc3f" />
+<img width="1432" height="794" alt="Scherm­afbeelding 2026-12-02 om 14 27 42" src="https://github.com/user-attachments/assets/3d4e7e1a-9625-44a8-bed3-cd9ebec7213d" />
 
 ## Kenmerken
 
